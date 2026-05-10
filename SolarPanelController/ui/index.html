@@ -1,0 +1,58 @@
+<!DOCTYPE HTML>
+<html lang="cs">
+<head>
+    <title>Jaroslav Němec</title>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="stylesheet" href="main.css"/>
+<!--    <style>-->
+<!--        {{Styles}}-->
+<!--    </style>-->
+</head>
+
+<body class="is-preload">
+
+<div id="page-wrapper">
+    <header id="header" class="alt">
+        <h1><a href="https://jarda.borec.cz">Jaroslav Němec</a></h1>
+        <nav>
+            <a href="http://jarda.borec.cz/Documents/SolarPanelsController/index.html"><i class="fa fa-flag"></i>Documentation</a>
+            <a href="https://github.com/JarousNemec"><i class="fa fa-flag"></i>Github</a>
+            <a href="http://jarda.borec.cz"><i class="fa fa-flag"></i>Home</a>
+        </nav>
+    </header>
+    <div id="grid-apps" >
+        <div>
+            <form method="POST" autocomplete="off">
+                <label style="color: {{Color}}">{{State}}</label><br/>
+                <label>Kód:</label>
+                <input type="password" name="code" autocomplete="off"><br/>
+                <input type="submit" value="{{Command}}">
+            </form>
+        </div>
+        <table style="margin-left:auto;margin-right:auto; margin-top: 5rem">
+            <tr>
+                <th>Čas záznamu</th>
+                <th>Teplota</th>
+                <th>Rychlost větru</th>
+            </tr>
+            <tr>
+                <td>{{Time}}</td>
+                <td>{{Temperature}}</td>
+                <td>{{WindSpeed}}</td>
+            </tr>
+        </table>
+    </div>
+    <div id="footer">
+        <div class="inner">
+            <span>Kontakt: <a href="mailto:jarous.nemec@gmail.com">jarous.nemec@gmail.com</a></span>
+            <ul class="copyright">
+                <li>&copy;Jaroslav Němec. Jsem s Vámi od roku 2005.</li>
+                <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+                <li>Background vector: <a href="https://www.freepik.com/free-photos-vectors/background">freepik</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+</body>
+</html>
